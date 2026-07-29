@@ -15,10 +15,10 @@ public class Wocky : CustomAncientModel
     public override string? CustomRunHistoryIconOutlinePath  => "Wocky/images/ancients/small_icon_outline.png";
     public override string? CustomScenePath   => "Wocky/images/ancients/scene.tscn";
 
-    // public override bool IsValidForAct(ActModel act)
-    // {
-    //     return act.ActNumber() == 2;
-    // }
+    public override bool IsValidForAct(ActModel act)
+    {
+        return act.ActNumber() == 2;
+    }
     
     protected override OptionPools MakeOptionPools => new OptionPools(
         [

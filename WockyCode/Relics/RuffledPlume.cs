@@ -2,8 +2,8 @@
 
 namespace Wocky.WockyCode.Relics;
 
-public abstract class RuffledPlume : WockyRelic
+public abstract class RuffledPlume // : WockyRelic
 {
-    public override RelicRarity Rarity => RelicRarity.Ancient;
+//    public override RelicRarity Rarity => RelicRarity.Ancient;
     
 }

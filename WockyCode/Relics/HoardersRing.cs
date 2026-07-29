@@ -2,8 +2,8 @@
 
 namespace Wocky.WockyCode.Relics;
 
-public abstract class HoardersRing : WockyRelic
+public abstract class HoardersRing //: WockyRelic
 {
-    public override RelicRarity Rarity => RelicRarity.Ancient;
+    // public override RelicRarity Rarity => RelicRarity.Ancient;
     
 }
