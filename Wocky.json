@@ -1,0 +1,14 @@
+﻿{
+  "id": "Wocky",
+  "name": "Wocky",
+  "author": "BananaBread",
+  "description": "Adds a modded Ancient to the game: Wocky",
+  "version": "v0.0.0",
+  "min_game_version": "0.107.0",
+  "has_pck": true,
+  "has_dll": true,
+  "dependencies": [
+    {"id": "BaseLib", "min_version": "3.3.8"}
+  ],
+  "affects_gameplay": true
+}
