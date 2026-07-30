@@ -1,9 +1,11 @@
-﻿using MegaCrit.Sts2.Core.Entities.Relics;
+using MegaCrit.Sts2.Core.Entities.Relics;
+using Wocky.WockyCode.Relics;
 
 namespace Wocky.WockyCode.Relics;
 
-public abstract class ShinyRock //: WockyRelic
+public class ShinyRock() : WockyRelic
 {
-    //public override RelicRarity Rarity => RelicRarity.Ancient;
+    
+        
     
 }

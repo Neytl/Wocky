@@ -1,5 +1,8 @@
 ﻿using BaseLib.Abstracts;
 using BaseLib.Extensions;
+using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Entities.Relics;
+using MegaCrit.Sts2.Core.Models.RelicPools;
 using Wocky.WockyCode.Extensions;
 
 namespace Wocky.WockyCode.Relics;
@@ -10,6 +13,8 @@ namespace Wocky.WockyCode.Relics;
 /// This will generate a class that extends this one.
 /// You can also just create the class manually; just make sure to inherit from this class.
 /// </summary>
+
+[Pool(typeof(EventRelicPool))]
 public abstract class WockyRelic : CustomRelicModel
 {
     //Wocky/images/relics
@@ -19,4 +24,7 @@ public abstract class WockyRelic : CustomRelicModel
         $"{Id.Entry.RemovePrefix().ToLowerInvariant()}_outline.png".RelicImagePath();
 
     protected override string BigIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigRelicImagePath();
+    
+    public override RelicRarity Rarity =>
+        RelicRarity.Ancient;
 }
