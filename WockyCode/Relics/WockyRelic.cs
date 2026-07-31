@@ -18,12 +18,13 @@ namespace Wocky.WockyCode.Relics;
 public abstract class WockyRelic : CustomRelicModel
 {
     //Wocky/images/relics
-    public override string PackedIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".RelicImagePath();
+    public override string PackedIconPath => $"{this.GetType().Name}.png".RelicImagePath();
 
     protected override string PackedIconOutlinePath =>
-        $"{Id.Entry.RemovePrefix().ToLowerInvariant()}_outline.png".RelicImagePath();
+        $"{this.GetType().Name}-O.png".RelicImagePath();
 
-    protected override string BigIconPath => $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".BigRelicImagePath();
+    // protected override string BigIconPath => $"{this.GetType().Name}.png".BigRelicImagePath();
+    protected override string BigIconPath => PackedIconPath;
     
     public override RelicRarity Rarity =>
         RelicRarity.Ancient;

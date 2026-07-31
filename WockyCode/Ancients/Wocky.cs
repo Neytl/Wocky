@@ -18,18 +18,19 @@ public class Wocky : CustomAncientModel
             // Finished
             
             // Code Working
-            // AncientOption<SlimyWatch>(),
-            // AncientOption<HoardersRing>(),
-            // AncientOption<PaperDragun>(),
-            // AncientOption<ByrdFeed>(),
+            AncientOption<SlimyWatch>(),
+            AncientOption<HoardersRing>(),
+            AncientOption<PaperDragun>(),
+            AncientOption<ByrdFeed>(),
             
             // In Progress
             AncientOption<RustedHelm>(),
             AncientOption<ShinyRock>(),
             AncientOption<RuffledPlume>(),
-            // AncientOption<GreedySpirit>(),
-            // AncientOption<FavorableWinds>(),
-            // AncientOption<PilferedGoods>()
+         
+            AncientOption<GreedySpirit>(),
+            AncientOption<FavorableWinds>(),
+            AncientOption<PilferedGoods>()
         ]
     );
 

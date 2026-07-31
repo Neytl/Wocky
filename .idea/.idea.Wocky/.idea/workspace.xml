@@ -11,8 +11,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d44e643-6ea1-4a33-a84b-0243199fefe1" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/uid_cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/uid_cache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/ByrdFeed.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/ByrdFeed.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/ancients.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/ancients.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/cards.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/cards.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/powers.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/WockyRelic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/WockyRelic.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -88,6 +95,8 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Publish to folder.Publish Wocky to folder (1).executor": "Run",
     "Publish to folder.Publish Wocky to folder (10).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (11).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (12).executor": "Run",
     "Publish to folder.Publish Wocky to folder (2).executor": "Run",
     "Publish to folder.Publish Wocky to folder (3).executor": "Run",
     "Publish to folder.Publish Wocky to folder (4).executor": "Run",
@@ -114,6 +123,22 @@
 }]]></component>
   <component name="RunManager" selected="GDScript Start and Debug.Player GDScript">
     <configuration name="Publish Wocky to folder (10)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (11)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (12)" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
         <runtimes>
           <item value="Portable" />
@@ -260,9 +285,9 @@
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="Initial Commit" />
-    <MESSAGE value="Add image files" />
     <MESSAGE value="Working in game!" />
-    <option name="LAST_COMMIT_MESSAGE" value="Working in game!" />
+    <MESSAGE value="Add image files" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add image files" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
