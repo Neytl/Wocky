@@ -11,27 +11,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d44e643-6ea1-4a33-a84b-0243199fefe1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/WockyCode/Cards/TimeWarp.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/ByrdFeed.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/FavorableWinds.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/Ginger.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/GreedySpirit.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/PaperDragun.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/PaperFawx.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/PilferedGoods.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/RustedHelm.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/SlimyWatch.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/Relics/Turnip.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/images/ancients/map_icon.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/ancients/map_icon.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/images/ancients/map_icon_outline.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/ancients/map_icon_outline.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/cards.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/cards.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/HoardersRing.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/HoardersRing.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/RuffledPlume.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/RuffledPlume.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/WockyRelic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/WockyRelic.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -106,6 +87,7 @@
     "GDScript Start and Debug.Player GDScript.executor": "Debug",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Publish to folder.Publish Wocky to folder (1).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (10).executor": "Run",
     "Publish to folder.Publish Wocky to folder (2).executor": "Run",
     "Publish to folder.Publish Wocky to folder (3).executor": "Run",
     "Publish to folder.Publish Wocky to folder (4).executor": "Run",
@@ -131,6 +113,14 @@
   }
 }]]></component>
   <component name="RunManager" selected="GDScript Start and Debug.Player GDScript">
+    <configuration name="Publish Wocky to folder (10)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
     <configuration name="Publish Wocky to folder (1)" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
         <runtimes>
@@ -220,7 +210,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Editor" type="RunExe" factoryName=".NET Executable">
-      <option name="EXE_PATH" value="$PROJECT_DIR$/../../../../megadot/MegaDot_v4.5.1-stable_mono_win64.exe" />
+      <option name="EXE_PATH" value="C:\megadot\MegaDot_v4.5.1-stable_mono_win64.exe" />
       <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot; --editor" />
       <option name="WORKING_DIRECTORY" value="C:\Users\nrr00\RiderProjects\Wocky" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -236,7 +226,7 @@
       </method>
     </configuration>
     <configuration name="Player" type="RunExe" factoryName=".NET Executable">
-      <option name="EXE_PATH" value="$PROJECT_DIR$/../../../../megadot/MegaDot_v4.5.1-stable_mono_win64.exe" />
+      <option name="EXE_PATH" value="C:\megadot\MegaDot_v4.5.1-stable_mono_win64.exe" />
       <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot;" />
       <option name="WORKING_DIRECTORY" value="C:\Users\nrr00\RiderProjects\Wocky" />
       <option name="PASS_PARENT_ENVS" value="1" />

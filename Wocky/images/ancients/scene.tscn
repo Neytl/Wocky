@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://cayf58yeshijw"]
+
+[ext_resource type="Texture2D" uid="uid://sxd8fol20ros" path="res://scenes/events/background_scenes/Scene.png" id="1_cn7y0"]
+
+[node name="WockyWocky" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
+offset_left = -290.0
+offset_top = -66.0
+offset_right = 2188.9336
+offset_bottom = 1096.0
+texture = ExtResource("1_cn7y0")
+expand_mode = 1
