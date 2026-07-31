@@ -1,6 +1,7 @@
 using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Events;
 using MegaCrit.Sts2.Core.Models;
 using Wocky.WockyCode.Relics;
 
@@ -22,12 +23,11 @@ public class Wocky : CustomAncientModel
             AncientOption<HoardersRing>(),
             AncientOption<PaperDragun>(),
             AncientOption<ByrdFeed>(),
-            
-            // In Progress
             AncientOption<RustedHelm>(),
             AncientOption<ShinyRock>(),
             AncientOption<RuffledPlume>(),
-         
+            
+            // In Progress
             AncientOption<GreedySpirit>(),
             AncientOption<FavorableWinds>(),
             AncientOption<PilferedGoods>()
@@ -42,4 +42,13 @@ public class Wocky : CustomAncientModel
     {
         return act.ActNumber() == 2;
     }
+    
+    protected override IReadOnlyList<EventOption> GenerateInitialOptions()
+    {
+        List<AncientOption> options = OptionPools.Roll(Rng, this);
+        CurrentRelicIds = [.. options.Select((Func<AncientOption, ModelId>)(option => option.ModelForOption.Id))];
+        return [.. options.Select((Func<AncientOption, EventOption>)(option => RelicOption(option.ModelForOption)))];
+    }
+
+    public static List<ModelId> CurrentRelicIds = [];
 }

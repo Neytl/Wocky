@@ -8,7 +8,6 @@ namespace Wocky.WockyCode.Relics;
 public class SlimyWatch() : WockyRelic
 {
     public override bool HasUponPickupEffect => true;
-    
     protected override IEnumerable<IHoverTip> ExtraHoverTips => HoverTipFactory.FromCardWithCardHoverTips<TimeWarp>();
 
     public override async Task AfterObtained()
