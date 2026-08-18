@@ -2,7 +2,10 @@ using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Events;
+using MegaCrit.Sts2.Core.Factories;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Events;
+using MegaCrit.Sts2.Core.Models.Relics;
 using Wocky.WockyCode.Relics;
 
 namespace Wocky.WockyCode.Ancients;
@@ -20,16 +23,16 @@ public class Wocky : CustomAncientModel
             
             // Code Working
             AncientOption<SlimyWatch>(),
-            AncientOption<HoardersRing>(),
-            AncientOption<PaperDragun>(),
-            AncientOption<ByrdFeed>(),
-            AncientOption<RustedHelm>(),
-            AncientOption<ShinyRock>(),
-            AncientOption<RuffledPlume>(),
+            // AncientOption<HoardersRing>(),
+            // AncientOption<PaperDragun>(),
+            // AncientOption<ByrdFeed>(),
+            // AncientOption<RustedHelm>(),
+            // AncientOption<ShinyRock>(),
+            // AncientOption<RuffledPlume>(),
             
             // In Progress
             AncientOption<GreedySpirit>(),
-            AncientOption<FavorableWinds>(),
+            // AncientOption<FavorableWinds>(),
             AncientOption<PilferedGoods>()
         ]
     );
@@ -46,7 +49,26 @@ public class Wocky : CustomAncientModel
     protected override IReadOnlyList<EventOption> GenerateInitialOptions()
     {
         List<AncientOption> options = OptionPools.Roll(Rng, this);
+        
         CurrentRelicIds = [.. options.Select((Func<AncientOption, ModelId>)(option => option.ModelForOption.Id))];
+
+        for (int i = 0; i < options.Count; i++)
+        {
+            if (options[i].ModelForOption is PilferedGoods)
+            {
+                // Pilfered Goods - roll a random relic from the act 2 ancients
+                List<AncientOption> eventOptions =
+                [
+                    .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Orobas>()),
+                    .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Pael>()),
+                    .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Tezcatara>()),
+                    .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Darv>())
+                ];
+                
+                CurrentRelicIds[i] = eventOptions[Rng.NextInt(eventOptions.Count)].ModelForOption.Id;
+            }
+        }
+        
         return [.. options.Select((Func<AncientOption, EventOption>)(option => RelicOption(option.ModelForOption)))];
     }
 

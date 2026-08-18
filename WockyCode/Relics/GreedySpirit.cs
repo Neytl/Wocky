@@ -1,3 +1,4 @@
+using MegaCrit.Sts2.Core.AutoSlay.Handlers.Screens;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
@@ -27,17 +28,17 @@ public class GreedySpirit() : WockyRelic
     {
         if (player != Owner)
             return false;
-        
-        // foreach (CardCreationResult cardReward in cardRewards)
-        // {
-        //     
-        //     CardCmd.PreviewCardPileAdd([await CardPileCmd.Add(Owner.RunState.CloneCard(cardReward.Card), PileType.Deck)], 2F);
-        // }
-        //
-        // BingBong
+
+        foreach (CardCreationResult cardReward in cardRewards)
+        {
+            _ = Task.Run(async () => {
+                CardCmd.PreviewCardPileAdd(
+                    [await CardPileCmd.Add(Owner.RunState.CloneCard(cardReward.Card), PileType.Deck)], 2F);
+            }); 
+        }
         
         return true;
     }
     
-    
+    CardRewardScreenHandler
 }

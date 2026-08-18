@@ -12,7 +12,7 @@
 	"WOCKY-RUFFLED_PLUME.flavor": "Nyehhh...",
 
 	"WOCKY-SHINY_ROCK.title": "Shiny Rock",
-	"WOCKY-SHINY_ROCK.description": "Start each combat with [blue]{PlatingPower}[/blue] Plating. When you enter a '?' Room, upgrade this by [blue]1[/blue].",	
+	"WOCKY-SHINY_ROCK.description": "Start each combat with [blue]{PlatingPower}[/blue] Plating. When you enter a [gold]'?' Room[/gold], upgrade this by [blue]1[/blue].",	
 	"WOCKY-SHINY_ROCK.flavor": "A relic for the incurably curious.",
 
 	"WOCKY-RUSTED_HELM.title": "Rusted Helm",
@@ -28,11 +28,11 @@
 	"WOCKY-PAPER_DRAGUN.flavor": "Such phine kreases and elegunt folds!",
 
 	"WOCKY-PAPER_FAWX.title": "Paper Fawx",
-	"WOCKY-PAPER_FAWX.description": "Enemies with [gold]Block[/gold] take [blue]1[/blue][blue]5[/blue]% more damage.",	
+	"WOCKY-PAPER_FAWX.description": "Enemies with [gold]Block[/gold] take [blue]20%[/blue] more damage.",	
 	"WOCKY-PAPER_FAWX.flavor": "A masterful recreation of a peculiar little creature.",
 
 	"WOCKY-SLIMY_WATCH.title": "Slimy Watch",
-	"WOCKY-SLIMY_WATCH.description": "Upon pickup, add [blue]1[/blue] Time Warp to your Deck.",	
+	"WOCKY-SLIMY_WATCH.description": "Upon pickup, add [blue]1[/blue] [gold]Time Warp[/gold] to your Deck.",	
 	"WOCKY-SLIMY_WATCH.flavor": "Tick Tok Tick… the watch itself seems to be out of patience.",
 
 	"WOCKY-GREEDY_SPIRIT.title": "Greedy Spirit",
@@ -40,7 +40,7 @@
 	"WOCKY-GREEDY_SPIRIT.flavor": "Greed is good.",
 
 	"WOCKY-FAVORABLE_WINDS.title": "Favorable Winds",
-	"WOCKY-FAVORABLE_WINDS.description": "Give any [blue]3[/blue] of your relics to Wocky. Gain {energyPrefix:energyIcons(1)} at the start of your turns.",	
+	"WOCKY-FAVORABLE_WINDS.description": "Give your first [blue]3[/blue] relics to Wocky. Gain {energyPrefix:energyIcons(1)} at the start of your turns.",	
 	"WOCKY-FAVORABLE_WINDS.flavor": "You can feel the winds carrying you up The Spire.",
 
 	"WOCKY-TURNIP.title": "Turnip",
