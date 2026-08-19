@@ -1,8 +1,11 @@
 using BaseLib.Abstracts;
 using BaseLib.Extensions;
 using BaseLib.Utils;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Events;
 using MegaCrit.Sts2.Core.Factories;
+using MegaCrit.Sts2.Core.Helpers;
+using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Events;
@@ -20,27 +23,27 @@ public class Wocky : CustomAncientModel
 
     public override string? CustomRunHistoryIconOutlinePath  => "Wocky/images/ancients/small_icon_outline.png";
 
+    public override string? CustomScenePath   => "Wocky/images/ancients/scene.tscn";
+
     protected override OptionPools MakeOptionPools => new OptionPools(
         [
             // Finished
             
             // Code Working
             // AncientOption<HoardersRing>(),
-            AncientOption<PaperDragun>(),
-            AncientOption<ByrdFeed>(),
+            // AncientOption<PaperDragun>(),
+            // AncientOption<ByrdFeed>(),
             // AncientOption<RustedHelm>(),
             // AncientOption<ShinyRock>(),
-            // AncientOption<FavorableWinds>(),
+            AncientOption<FavorableWinds>(),
             // AncientOption<SlimyWatch>(),
             // AncientOption<RuffledPlume>(),
             
             // In Progress
-            AncientOption<GreedySpirit>(),
-            // AncientOption<PilferedGoods>()
+            AncientOption<PilferedGoods>(),
+            AncientOption<GreedySpirit>()
         ]
     );
-
-    public override string? CustomScenePath   => "Wocky/images/ancients/scene.tscn";
 
     public override bool IsValidForAct(ActModel act)
     {
@@ -51,35 +54,73 @@ public class Wocky : CustomAncientModel
     {
         List<AncientOption> options = OptionPools.Roll(Rng, this);
         
+        // Move Greedy spirit to the bottom
+        for (int i = 0; i < options.Count - 1; i++)
+        {
+            if (options[i].ModelForOption is GreedySpirit)
+            {
+                (options[2], options[i]) = (options[i], options[2]);
+                break;
+            }
+        }
+
+        List<EventOption> result = [.. options.Select((Func<AncientOption, EventOption>)(option => RelicOption(option.ModelForOption)))];
         CurrentRelicIds = [.. options.Select((Func<AncientOption, ModelId>)(option => option.ModelForOption.Id))];
 
-        Log.Warn(" = Searching...");
+        // Generate a pilfered relic
         for (int i = 0; i < options.Count; i++)
         {
             if (options[i].ModelForOption is PilferedGoods)
             {
-                Log.Warn(" = Found!");
-
                 // Pilfered Goods - roll a random relic from the act 2 ancients
-                List<AncientOption> eventOptions =
+                List<EventOption> eventOptions =
                 [
-                    .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Orobas>()),
-                    .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Pael>()),
-                    .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Tezcatara>()),
-                    .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Darv>())
+                    .. ModelDb.AncientEvent<Orobas>().AllPossibleOptions,
+                    .. ModelDb.AncientEvent<Pael>().AllPossibleOptions,
+                    .. ModelDb.AncientEvent<Tezcatara>().AllPossibleOptions, 
+                    .. ModelDb.AncientEvent<Darv>().AllPossibleOptions
                 ];
 
                 foreach (var option in eventOptions)
                 {
-                    Log.Warn(" = " + option.ModelForOption.Id);
+                    Log.Warn(" = " + option.Relic?.Id);
                 }
+
+                EventOption selectedOption = eventOptions[Rng.NextInt(eventOptions.Count)];
+                if (selectedOption.Relic == null) return result;
+                Log.Warn("SELECTED = " + selectedOption.Relic.Id);
                 
-                CurrentRelicIds[i] = eventOptions[Rng.NextInt(eventOptions.Count)].ModelForOption.Id;
+                CurrentRelicIds[i] = selectedOption.Relic.Id;
+                result[i] = PilferedOption(selectedOption.Relic);
+                // result[i] = RelicOption(selectedOption.Relic);
+                
             }
         }
-        
-        return [.. options.Select((Func<AncientOption, EventOption>)(option => RelicOption(option.ModelForOption)))];
+
+        return result;
     }
 
+    private EventOption PilferedOption(RelicModel relic)
+    {
+        relic.AssertMutable();
+        if (this.Owner != null) relic.Owner = this.Owner;
+        string textKey =  $"{StringHelper.Slugify(this.GetType().Name)}.pages.INITIAL.options.{relic.Id.Entry}";
+        LocString title = new LocString("relics", "WOCKY-PILFERED_GOODS.pilfered");
+        title.Add("Relic", new LocString("relics", relic.Id.Entry + ".title"));
+        LocString description = GetOptionDescription(textKey) ?? relic.DynamicEventDescription;
+        return new EventOption(this, OnChosen, title, description, textKey, relic.HoverTipsExcludingRelic).WithRelic(relic);
+        
+        async Task OnChosen()
+        {
+            var player = this.Owner;
+            if (player != null)
+            {
+                await RelicCmd.Obtain(relic, player);
+            }
+
+            this.Done();
+        }
+    }
+    
     public static List<ModelId> CurrentRelicIds = [];
 }

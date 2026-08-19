@@ -22,6 +22,7 @@
 	"WOCKY-PILFERED_GOODS.title": "Pilfered Goods",
 	"WOCKY-PILFERED_GOODS.description": "Obtain a random relic from another Ancient.",	
 	"WOCKY-PILFERED_GOODS.flavor": "Pilfered? I prefer the term double-collected.",
+	"WOCKY-PILFERED_GOODS.pilfered": "Pilfered {Relic}",
 
 	"WOCKY-PAPER_DRAGUN.title": "Paper Dragun",
 	"WOCKY-PAPER_DRAGUN.description": "Upon pickup, obtain [gold]Paper Krane[/gold], [gold]Paper Phrog[/gold], and [gold]Paper Fawx[/gold].",	
@@ -36,7 +37,7 @@
 	"WOCKY-SLIMY_WATCH.flavor": "Tick Tok Tick… the watch itself seems to be out of patience.",
 
 	"WOCKY-GREEDY_SPIRIT.title": "Greedy Spirit",
-	"WOCKY-GREEDY_SPIRIT.description": "Take ALL [blue]3[/blue] options from Wocky. When you open a card reward, automatically add all cards to your deck.",	
+	"WOCKY-GREEDY_SPIRIT.description": "Take ALL [blue]3[/blue] options from Wocky. When you open a card reward, automatically obtain a copy of all cards.",	
 	"WOCKY-GREEDY_SPIRIT.flavor": "Greed is good.",
 
 	"WOCKY-FAVORABLE_WINDS.title": "Favorable Winds",
