@@ -3,6 +3,7 @@ using BaseLib.Extensions;
 using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Events;
 using MegaCrit.Sts2.Core.Factories;
+using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Events;
 using MegaCrit.Sts2.Core.Models.Relics;
@@ -17,27 +18,27 @@ public class Wocky : CustomAncientModel
 
     public override string? CustomRunHistoryIconPath  => "Wocky/images/ancients/small_icon.png";
 
+    public override string? CustomRunHistoryIconOutlinePath  => "Wocky/images/ancients/small_icon_outline.png";
+
     protected override OptionPools MakeOptionPools => new OptionPools(
         [
             // Finished
             
             // Code Working
-            AncientOption<SlimyWatch>(),
             // AncientOption<HoardersRing>(),
-            // AncientOption<PaperDragun>(),
-            // AncientOption<ByrdFeed>(),
+            AncientOption<PaperDragun>(),
+            AncientOption<ByrdFeed>(),
             // AncientOption<RustedHelm>(),
             // AncientOption<ShinyRock>(),
+            // AncientOption<FavorableWinds>(),
+            // AncientOption<SlimyWatch>(),
             // AncientOption<RuffledPlume>(),
             
             // In Progress
             AncientOption<GreedySpirit>(),
-            // AncientOption<FavorableWinds>(),
-            AncientOption<PilferedGoods>()
+            // AncientOption<PilferedGoods>()
         ]
     );
-
-    public override string? CustomRunHistoryIconOutlinePath  => "Wocky/images/ancients/small_icon_outline.png";
 
     public override string? CustomScenePath   => "Wocky/images/ancients/scene.tscn";
 
@@ -52,10 +53,13 @@ public class Wocky : CustomAncientModel
         
         CurrentRelicIds = [.. options.Select((Func<AncientOption, ModelId>)(option => option.ModelForOption.Id))];
 
+        Log.Warn(" = Searching...");
         for (int i = 0; i < options.Count; i++)
         {
             if (options[i].ModelForOption is PilferedGoods)
             {
+                Log.Warn(" = Found!");
+
                 // Pilfered Goods - roll a random relic from the act 2 ancients
                 List<AncientOption> eventOptions =
                 [
@@ -64,6 +68,11 @@ public class Wocky : CustomAncientModel
                     .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Tezcatara>()),
                     .. OptionPools.Roll(Rng, ModelDb.AncientEvent<Darv>())
                 ];
+
+                foreach (var option in eventOptions)
+                {
+                    Log.Warn(" = " + option.ModelForOption.Id);
+                }
                 
                 CurrentRelicIds[i] = eventOptions[Rng.NextInt(eventOptions.Count)].ModelForOption.Id;
             }

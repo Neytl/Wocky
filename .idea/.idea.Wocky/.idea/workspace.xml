@@ -14,20 +14,14 @@
       <change beforePath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.godot/imported/TimeWarp.png-750224507e4723d635505b448d21c134.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/TimeWarp.png-750224507e4723d635505b448d21c134.ctex" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.godot/imported/TimeWarp.png-750224507e4723d635505b448d21c134.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/TimeWarp.png-750224507e4723d635505b448d21c134.md5" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.godot/imported/TimeWarp.png-bf63cfe942d9a84976addf5581b89cba.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/TimeWarp.png-bf63cfe942d9a84976addf5581b89cba.ctex" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.godot/imported/TimeWarp.png-bf63cfe942d9a84976addf5581b89cba.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/TimeWarp.png-bf63cfe942d9a84976addf5581b89cba.md5" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.godot/uid_cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/uid_cache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/images/card_portraits/TimeWarp.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/card_portraits/TimeWarp.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/images/card_portraits/TimeWarp.png.import" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/card_portraits/time_warp.png.import" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/card_portraits/TimeWarp.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/Wocky/images/card_portraits/big/TimeWarp.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/card_portraits/big/TimeWarp.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/cards.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/cards.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/card_portraits/big/TimeWarp.png.import" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/card_portraits/big/TimeWarp.png.import" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/card_portraits/time_warp.png.import" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Cards/TimeWarp.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Cards/TimeWarp.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Cards/WockyCard.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Cards/WockyCard.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/FavorableWinds.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/FavorableWinds.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WockyCode/Relics/GreedySpirit.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/GreedySpirit.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -57,6 +51,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/23/212fc185/RelicModel.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/26/d9cdc140/PaperPhrog.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/27/718e9621/CardRewardScreenHandler.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/28/e633d7d9/CardReward.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/2a/7750de66/ModelId.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/37/8c771e76/VoidForm.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/3b/f3cefc52/MeatOnTheBone.cs" root0="SKIP_HIGHLIGHTING" />
@@ -67,10 +62,14 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/5d/eccaba75/MrStruggles.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/5f/786bc566/StrengthPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/5f/92892bc8/RelicCmd.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/61/669011f5/RewardSelectedMessage.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/62/e6ae3bc9/PiercingWail.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/6b/5cc4afbe/CloakAndDagger.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/64/f8b95a4b/NCardRewardSelectionScreen.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/67/6800ef31/Logger.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/6b/5cc4afbe/CloakAndDagger.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/6e/f841a63b/RelicGrabBag.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/78/3c043f8d/UnsettlingLamp.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/79/402344cd/CardFactory.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/7a/271f4044/Storybook.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/7b/8be29098/CardModel.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/82/ab3b11a2/PenNib.cs" root0="SKIP_HIGHLIGHTING" />
@@ -90,6 +89,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/bc/aa0ec807/PaelsEye.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/bd/a1846e59/WingCharm.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/c5/20bb255d/RunManager.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/cb/ce938f05/CardEnergyCost.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/cf/44cbbf4c/Player.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/d7/38e75b6d/CardPileCmd.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/dd/a60ea13a/AbstractModel.cs" root0="SKIP_HIGHLIGHTING" />
@@ -104,6 +104,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/17/c614f4e5/RelicModelExtensions.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/3a/6d71e524/CustomActModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/74/b7e5fe28/CustomAncientModel.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/a6/3c69824d/CommonActions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/aa/be4df417/BackgroundScenePath.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/ba/11b3deed/ExhaustiveVar.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/d2/207d9fc8/CustomRelicModel.cs" root0="SKIP_HIGHLIGHTING" />
@@ -149,6 +150,7 @@
     "Publish to folder.Publish Wocky to folder (14).executor": "Run",
     "Publish to folder.Publish Wocky to folder (15).executor": "Run",
     "Publish to folder.Publish Wocky to folder (16).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (17).executor": "Run",
     "Publish to folder.Publish Wocky to folder (2).executor": "Run",
     "Publish to folder.Publish Wocky to folder (3).executor": "Run",
     "Publish to folder.Publish Wocky to folder (4).executor": "Run",
@@ -223,6 +225,14 @@
       <method v="2" />
     </configuration>
     <configuration name="Publish Wocky to folder (16)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (17)" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
         <runtimes>
           <item value="Portable" />
