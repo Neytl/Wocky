@@ -11,13 +11,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d44e643-6ea1-4a33-a84b-0243199fefe1" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.godot/editor/editor_layout.cfg" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/editor_layout.cfg" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.godot/uid_cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/uid_cache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -405,7 +401,8 @@
     <MESSAGE value="Images now load in game" />
     <MESSAGE value="More relics implemented" />
     <MESSAGE value="GreedySpirit effect working" />
-    <option name="LAST_COMMIT_MESSAGE" value="GreedySpirit effect working" />
+    <MESSAGE value="Fixed PilferedGoods relic" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixed PilferedGoods relic" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

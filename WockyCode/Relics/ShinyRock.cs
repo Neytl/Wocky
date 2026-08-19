@@ -12,7 +12,7 @@ namespace Wocky.WockyCode.Relics;
 
 public class ShinyRock() : WockyRelic
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<PlatingPower>(4)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<PlatingPower>(3)];
     public override async Task AfterRoomEntered(AbstractRoom room)
     {
         if (room is EventRoom)
