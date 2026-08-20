@@ -38,7 +38,7 @@ public class Wocky : CustomAncientModel
             // AncientOption<SlimyWatch>(),
             // AncientOption<RuffledPlume>(),
             // AncientOption<PilferedGoods>(),
-            AncientOption<GreedySpirit>()
+            // AncientOption<GreedySpirit>()
         ]
     );
 

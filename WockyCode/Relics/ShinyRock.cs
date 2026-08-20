@@ -1,6 +1,8 @@
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Map;
+using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Models.Relics;
 using MegaCrit.Sts2.Core.Rooms;
@@ -16,16 +18,25 @@ public class ShinyRock() : WockyRelic
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<PlatingPower>(3)];
     public override async Task AfterRoomEntered(AbstractRoom room)
     {
-        if (room is EventRoom)
+        if (this.Owner.Creature.IsDead) return;
+        MapPoint? currentMapPoint = this.Owner.RunState.CurrentMapPoint;
+
+        if ((currentMapPoint != null ? (currentMapPoint.PointType != MapPointType.Unknown ? 1 : 0) : 1) != 0)
         {
-            DynamicVars["PlatingPower"].BaseValue++;
+            if (room is not CombatRoom) return;
+        
+            // Normal Combat Room
             Flash();
+            await PowerCmd.Apply<PlatingPower>(new ThrowingPlayerChoiceContext(), Owner.Creature, DynamicVars["PlatingPower"].BaseValue, Owner.Creature, null);
             return;
         }
         
-        if (room is not CombatRoom)
-            return;
+        // ? Room
+        PlatingValue++;
+        Flash();
+        if (room is not CombatRoom) return;
         
+        // Combat in a ? Room
         Flash();
         await PowerCmd.Apply<PlatingPower>(new ThrowingPlayerChoiceContext(), Owner.Creature, DynamicVars["PlatingPower"].BaseValue, Owner.Creature, null);
     }
