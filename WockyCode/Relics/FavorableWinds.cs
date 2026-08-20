@@ -14,10 +14,10 @@ public class FavorableWinds() : WockyRelic
     public override bool HasUponPickupEffect => true;
     public override async Task AfterObtained()
     {
-        for (int i = 0; i < 3; i++)
+        for (int i = 0; i < 2; i++)
         {
-            RelicModel relicToRemove = this.Owner.Relics.First();
-            if (relicToRemove == this) return;
+            RelicModel? relicToRemove = this.Owner.Relics.LastOrDefault(relic => relic != this);
+            if (relicToRemove == null) return;
             await RelicCmd.Remove(relicToRemove);
         }
     }

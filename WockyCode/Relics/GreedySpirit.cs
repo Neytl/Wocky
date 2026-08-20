@@ -12,17 +12,7 @@ namespace Wocky.WockyCode.Relics;
 
 public class GreedySpirit() : WockyRelic
 {
-    public override bool HasUponPickupEffect => true;
-    public override async Task AfterObtained()
-    {
-        foreach (ModelId option in Ancients.Wocky.CurrentRelicIds)
-        {
-            if (option == Id) continue;
-            _ = await RelicCmd.Obtain(ModelDb.GetById<RelicModel>(option).ToMutable(), Owner);
-        }
-    }
-    
-    // Target the exact class and the "ShowScreen" method
+    // Patch to copy cards from a card reward
     [HarmonyPatch(typeof(NCardRewardSelectionScreen), nameof(NCardRewardSelectionScreen.ShowScreen))]
     public class ShowScreenPatch
     {

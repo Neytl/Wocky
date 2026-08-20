@@ -11,8 +11,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d44e643-6ea1-4a33-a84b-0243199fefe1" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/FavorableWinds.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/FavorableWinds.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/GreedySpirit.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/GreedySpirit.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/RustedHelm.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/RustedHelm.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -37,8 +43,9 @@
 }</component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/750a787146734ce3aaba7b365f9eac71db28/a3/a13c7e5c/List`1.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/1e/e1f4656e/Nunchaku.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/1e/e1f4656e/Nunchaku.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/20/15ccc570/BrightestFlame.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/21/ba5f881a/TaskHelper.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/23/212fc185/RelicModel.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/26/d9cdc140/PaperPhrog.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/27/05ec306b/EventOption.cs" root0="FORCE_HIGHLIGHTING" />
@@ -75,6 +82,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/99/74722f42/LavaLamp.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/9c/00a4c775/MayhemPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/9f/b0cce0d6/Whistle.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/a9/bcf66e38/SavedPropertyAttribute.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/a9/ced6d6fb/ToyBox.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/ac/3bb5e1f3/ValuePropExtensions.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/ad/702fa09b/Gorget.cs" root0="SKIP_HIGHLIGHTING" />
@@ -96,6 +104,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/f0/f9fe71c8/LetterOpener.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/f3/4727fa49/PrismaticGem.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/f5/9b982468/CardCmd.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/aacc12814d7a4363a1395389c47af4ada0728/be/12b2a024/Enumerable.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/b69dc007445d4df8af3550056cc85d1918128/8f/aab9d7ca/CollectionsMarshal.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/17/57a33cb9/AncientOption.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/c19e4dbeb330425ebad4bf031f65f8a0f7a00/17/c614f4e5/RelicModelExtensions.cs" root0="SKIP_HIGHLIGHTING" />
@@ -153,6 +162,7 @@
     "Publish to folder.Publish Wocky to folder (18).executor": "Run",
     "Publish to folder.Publish Wocky to folder (19).executor": "Run",
     "Publish to folder.Publish Wocky to folder (2).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (20).executor": "Run",
     "Publish to folder.Publish Wocky to folder (3).executor": "Run",
     "Publish to folder.Publish Wocky to folder (4).executor": "Run",
     "Publish to folder.Publish Wocky to folder (5).executor": "Run",
@@ -258,6 +268,14 @@
       <method v="2" />
     </configuration>
     <configuration name="Publish Wocky to folder (1)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (20)" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
         <runtimes>
           <item value="Portable" />
@@ -402,7 +420,8 @@
     <MESSAGE value="More relics implemented" />
     <MESSAGE value="GreedySpirit effect working" />
     <MESSAGE value="Fixed PilferedGoods relic" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fixed PilferedGoods relic" />
+    <MESSAGE value="Nerf ShinyRock" />
+    <option name="LAST_COMMIT_MESSAGE" value="Nerf ShinyRock" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

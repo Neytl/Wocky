@@ -8,6 +8,7 @@ using MegaCrit.Sts2.Core.Helpers;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Events;
 using MegaCrit.Sts2.Core.Models.Relics;
 using Wocky.WockyCode.Relics;
@@ -28,15 +29,15 @@ public class Wocky : CustomAncientModel
     protected override OptionPools MakeOptionPools => new OptionPools(
         [
             // Finished
-            AncientOption<HoardersRing>(),
-            AncientOption<PaperDragun>(),
-            AncientOption<ByrdFeed>(),
+            // AncientOption<HoardersRing>(),
+            // AncientOption<PaperDragun>(),
+            // AncientOption<ByrdFeed>(),
             AncientOption<RustedHelm>(),
             AncientOption<ShinyRock>(),
             AncientOption<FavorableWinds>(),
-            AncientOption<SlimyWatch>(),
-            AncientOption<RuffledPlume>(),
-            AncientOption<PilferedGoods>(),
+            // AncientOption<SlimyWatch>(),
+            // AncientOption<RuffledPlume>(),
+            // AncientOption<PilferedGoods>(),
             AncientOption<GreedySpirit>()
         ]
     );
@@ -50,6 +51,16 @@ public class Wocky : CustomAncientModel
     {
         List<AncientOption> options = OptionPools.Roll(Rng, this);
         
+        // Move Favorable Winds to the top
+        for (int i = 1; i < options.Count; i++)
+        {
+            if (options[i].ModelForOption is FavorableWinds)
+            {
+                (options[0], options[i]) = (options[i], options[0]);
+                break;
+            }
+        }
+
         // Move Greedy spirit to the bottom
         for (int i = 0; i < options.Count - 1; i++)
         {
@@ -77,19 +88,20 @@ public class Wocky : CustomAncientModel
                     .. ModelDb.AncientEvent<Darv>().AllPossibleOptions
                 ];
 
-                foreach (var option in eventOptions)
-                {
-                    Log.Warn(" = " + option.Relic?.Id);
-                }
-
                 EventOption selectedOption = eventOptions[Rng.NextInt(eventOptions.Count)];
                 if (selectedOption.Relic == null) return result;
-                Log.Warn("SELECTED = " + selectedOption.Relic.Id);
                 
                 CurrentRelicIds[i] = selectedOption.Relic.Id;
                 result[i] = PilferedOption(selectedOption.Relic);
-                // result[i] = RelicOption(selectedOption.Relic);
-                
+            }
+        }
+
+        // Generate a GreedySpirit relic option
+        for (int i = 0; i < options.Count; i++)
+        {
+            if (options[i].ModelForOption is GreedySpirit)
+            {
+                result[i] = GreedySpiritOption(options[i].ModelForOption, options);
             }
         }
 
@@ -112,6 +124,30 @@ public class Wocky : CustomAncientModel
             if (player != null)
             {
                 await RelicCmd.Obtain(relic, player);
+            }
+
+            this.Done();
+        }
+    }
+    
+    // Collect all relics when selected
+    private EventOption GreedySpiritOption(RelicModel relic, List<AncientOption> options)
+    {
+        relic.AssertMutable();
+        if (this.Owner != null) relic.Owner = this.Owner;
+        string textKey =  $"{StringHelper.Slugify(this.GetType().Name)}.pages.INITIAL.options.{relic.Id.Entry}";
+        LocString description = GetOptionDescription(textKey) ?? relic.DynamicEventDescription;
+        return new EventOption(this, OnChosen, relic.Title, description, textKey, relic.HoverTipsExcludingRelic).WithRelic(relic);
+        
+        async Task OnChosen()
+        {
+            var player = this.Owner;
+            if (player != null)
+            {
+                foreach (var ancientOption in options)
+                {
+                    await RelicCmd.Obtain(ancientOption.ModelForOption, player);
+                }
             }
 
             this.Done();
