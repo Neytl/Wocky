@@ -1,6 +1,7 @@
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.Factories;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.RelicPools;
 using MegaCrit.Sts2.Core.Models.Relics;
@@ -11,7 +12,12 @@ namespace Wocky.WockyCode.Relics;
 
 public class ByrdFeed() : WockyRelic
 {
-    
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => new[]
+    {
+        WockyTips.RelicHoverTip<Ginger>(),
+        WockyTips.RelicHoverTip<Turnip>(),
+        WockyTips.RelicHoverTip<Strawberry>()
+    };
     public override async Task AfterObtained()
     {
         _ = await RelicCmd.Obtain(ModelDb.GetById<RelicModel>(ModelDb.GetId<Ginger>()).ToMutable(), Owner);

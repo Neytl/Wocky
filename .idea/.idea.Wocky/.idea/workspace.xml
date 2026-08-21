@@ -11,9 +11,28 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d44e643-6ea1-4a33-a84b-0243199fefe1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Ginger.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Ginger.png.import" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/PaperFawx.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/PaperFawx.png.import" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/PaperKrane.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/PaperPhrog.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Strawberry.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Turnip.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Turnip.png.import" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/WockyCode/WockyTips.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/uid_cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/uid_cache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/powers.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/static_hover_tips.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/static_hover_tips.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/ByrdFeed.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/ByrdFeed.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/PaperDragun.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/PaperDragun.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/RuffledPlume.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/RuffledPlume.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/RustedHelm.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/RustedHelm.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -63,6 +82,7 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/64/f8b95a4b/NCardRewardSelectionScreen.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/67/6800ef31/Logger.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/6b/5cc4afbe/CloakAndDagger.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/6b/6296b430/HoverTipFactory.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/6e/f841a63b/RelicGrabBag.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/73/5deedc7c/Tezcatara.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/78/3c043f8d/UnsettlingLamp.cs" root0="SKIP_HIGHLIGHTING" />
@@ -89,14 +109,16 @@
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/b8/9a8f66f8/PowerType.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/bc/aa0ec807/PaelsEye.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/bd/a1846e59/WingCharm.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/bd/f80cfc69/SereTalon.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/bf/9e9b1baa/EventModel.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/c5/20bb255d/RunManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/c7/e6b155a1/JuzuBracelet.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/cb/ce938f05/CardEnergyCost.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/cc/904f1299/Patter.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/cf/44cbbf4c/Player.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/d7/38e75b6d/CardPileCmd.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/dd/a60ea13a/AbstractModel.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/e1/670a6aef/ModelDb.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/e1/670a6aef/ModelDb.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/ec/908befa9/TouchOfOrobas.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/f0/5cefd298/Pael.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/f0/f9fe71c8/LetterOpener.cs" root0="FORCE_HIGHLIGHTING" />
@@ -130,6 +152,7 @@
     <setting file="file://$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/WockyCode/Relics/SlimyWatch.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/WockyCode/Relics/Turnip.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/WockyCode/WockyTips.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="ProjectColorInfo">{
@@ -161,6 +184,15 @@
     "Publish to folder.Publish Wocky to folder (19).executor": "Run",
     "Publish to folder.Publish Wocky to folder (2).executor": "Run",
     "Publish to folder.Publish Wocky to folder (20).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (21).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (22).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (23).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (24).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (25).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (26).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (27).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (28).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (29).executor": "Run",
     "Publish to folder.Publish Wocky to folder (3).executor": "Run",
     "Publish to folder.Publish Wocky to folder (4).executor": "Run",
     "Publish to folder.Publish Wocky to folder (5).executor": "Run",
@@ -281,6 +313,78 @@
       </riderPublish>
       <method v="2" />
     </configuration>
+    <configuration name="Publish Wocky to folder (21)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (22)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (23)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (24)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (25)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (26)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (27)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (28)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (29)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
     <configuration name="Publish Wocky to folder (2)" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
         <runtimes>
@@ -362,7 +466,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Editor" type="RunExe" factoryName=".NET Executable">
-      <option name="EXE_PATH" value="C:\megadot\MegaDot_v4.5.1-stable_mono_win64.exe" />
+      <option name="EXE_PATH" value="$PROJECT_DIR$/../../../../megadot/MegaDot_v4.5.1-stable_mono_win64.exe" />
       <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot; --editor" />
       <option name="WORKING_DIRECTORY" value="C:\Users\nrr00\RiderProjects\Wocky" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -378,7 +482,7 @@
       </method>
     </configuration>
     <configuration name="Player" type="RunExe" factoryName=".NET Executable">
-      <option name="EXE_PATH" value="C:\megadot\MegaDot_v4.5.1-stable_mono_win64.exe" />
+      <option name="EXE_PATH" value="$PROJECT_DIR$/../../../../megadot/MegaDot_v4.5.1-stable_mono_win64.exe" />
       <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot;" />
       <option name="WORKING_DIRECTORY" value="C:\Users\nrr00\RiderProjects\Wocky" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -420,7 +524,8 @@
     <MESSAGE value="Fixed PilferedGoods relic" />
     <MESSAGE value="Nerf ShinyRock" />
     <MESSAGE value="Balance changes." />
-    <option name="LAST_COMMIT_MESSAGE" value="Balance changes." />
+    <MESSAGE value="ShinyRock fixes" />
+    <option name="LAST_COMMIT_MESSAGE" value="ShinyRock fixes" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

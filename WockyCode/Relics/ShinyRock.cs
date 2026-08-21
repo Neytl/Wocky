@@ -1,5 +1,6 @@
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Map;
 using MegaCrit.Sts2.Core.Models;
@@ -16,6 +17,8 @@ public class ShinyRock() : WockyRelic
     public override bool ShowCounter => true;
     public override int DisplayAmount => (int)DynamicVars["PlatingPower"].BaseValue;
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<PlatingPower>(3)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<PlatingPower>()];
+
     public override async Task AfterRoomEntered(AbstractRoom room)
     {
         if (this.Owner.Creature.IsDead) return;

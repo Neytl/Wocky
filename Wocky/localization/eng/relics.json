@@ -1,55 +1,55 @@
 {
-"WOCKY-HOARDERS_RING.title": "Hoarder's Ring",
-"WOCKY-HOARDERS_RING.description": "At the start of your turns, deal [blue]1[/blue] damage to ALL enemies for each of your Relics.",
-"WOCKY-HOARDERS_RING.flavor": "BEHOLD, my stuff",
+	"WOCKY-HOARDERS_RING.title": "Hoarder's Ring",
+	"WOCKY-HOARDERS_RING.description": "At the start of your turns, deal [blue]1[/blue] damage to ALL enemies for each of your [gold][gold]Relic[/gold]s[/gold].",	
+	"WOCKY-HOARDERS_RING.flavor": "BEHOLD, my stuff",
 
-"WOCKY-BYRD_FEED.title": "Byrd Feed",
-"WOCKY-BYRD_FEED.description": "Upon pickup, obtain [gold]Turnip[/gold], [gold]Ginger[/gold], and [gold]Strawberry[/gold].",
-"WOCKY-BYRD_FEED.flavor": "All-natural, homegrown relics.",
+	"WOCKY-BYRD_FEED.title": "Byrd Feed",
+	"WOCKY-BYRD_FEED.description": "Upon pickup, obtain [gold]Turnip[/gold], [gold]Ginger[/gold], and [gold]Strawberry[/gold].",	
+	"WOCKY-BYRD_FEED.flavor": "All-natural, homegrown relics.",
 
-"WOCKY-RUFFLED_PLUME.title": "Ruffled Plume",
-"WOCKY-RUFFLED_PLUME.description": "At the start of your turns, play and [gold]Exhaust[/gold] the top card of your draw pile.",
-"WOCKY-RUFFLED_PLUME.flavor": "Nyehhh...",
+	"WOCKY-RUFFLED_PLUME.title": "Ruffled Plume",
+	"WOCKY-RUFFLED_PLUME.description": "At the start of your turns, play and [gold]Exhaust[/gold] the top card of your [gold]Draw Pile[/gold].",	
+	"WOCKY-RUFFLED_PLUME.flavor": "Nyehhh...",
 
-"WOCKY-SHINY_ROCK.title": "Shiny Rock",
-"WOCKY-SHINY_ROCK.description": "Start each combat with [blue]{PlatingPower}[/blue] Plating. When you enter a [gold]'?' Room[/gold], upgrade this by [blue]1[/blue].",
-"WOCKY-SHINY_ROCK.flavor": "A relic for the incurably curious.",
+	"WOCKY-SHINY_ROCK.title": "Shiny Rock",
+	"WOCKY-SHINY_ROCK.description": "Start each combat with [blue]{PlatingPower}[/blue] [gold]Plating[/gold]. When you enter a [gold]'?' Room[/gold], upgrade this by [blue]1[/blue].",	
+	"WOCKY-SHINY_ROCK.flavor": "A relic for the incurably curious.",
 
-"WOCKY-RUSTED_HELM.title": "Rusted Helm",
-"WOCKY-RUSTED_HELM.description": "When you play a [gold]Starter Card[/gold], gain [blue]{VigorPower}[/blue] [gold]Vigor[/gold] and increase this amount by [blue]1[/blue] for the combat.",
-"WOCKY-RUSTED_HELM.flavor": "A helm from a past era. Fitting of a true knight.",
+	"WOCKY-RUSTED_HELM.title": "Rusted Helm",
+	"WOCKY-RUSTED_HELM.description": "When you play a [gold]Starter Card[/gold], gain [blue]{VigorPower}[/blue] [gold]Vigor[/gold].",	
+	"WOCKY-RUSTED_HELM.flavor": "A helm from a past era. Fitting of a true knight.",
 
-"WOCKY-PILFERED_GOODS.title": "Pilfered Goods",
-"WOCKY-PILFERED_GOODS.description": "This relic appears as a random option from another act [blue]2[/blue] Ancient.",
-"WOCKY-PILFERED_GOODS.flavor": "Pilfered? I prefer the term double-collected.",
-"WOCKY-PILFERED_GOODS.pilfered": "Pilfered {Relic}",
+	"WOCKY-PILFERED_GOODS.title": "Pilfered Goods",
+	"WOCKY-PILFERED_GOODS.description": "This [gold]Relic[/gold] appears as a random option from another [gold]Act 2[/gold] [purple]Ancient[/purple].",	
+	"WOCKY-PILFERED_GOODS.flavor": "Pilfered? I prefer the term double-collected.",
+	"WOCKY-PILFERED_GOODS.pilfered": "Pilfered {Relic}",
 
-"WOCKY-PAPER_DRAGUN.title": "Paper Dragun",
-"WOCKY-PAPER_DRAGUN.description": "Upon pickup, obtain [gold]Paper Krane[/gold], [gold]Paper Phrog[/gold], and [gold]Paper Fawx[/gold].",
-"WOCKY-PAPER_DRAGUN.flavor": "Such phine kreases and elegunt folds!"
-,
+	"WOCKY-PAPER_DRAGUN.title": "Paper Dragun",
+	"WOCKY-PAPER_DRAGUN.description": "Upon pickup, obtain [gold]Paper Krane[/gold], [gold]Paper Phrog[/gold], and [gold]Paper Fawx[/gold].",	
+	"WOCKY-PAPER_DRAGUN.flavor": "Such phine kreases and elegunt folds!"
+	,
 
-"WOCKY-PAPER_FAWX.title": "Paper Fawx",
-"WOCKY-PAPER_FAWX.description": "Enemies with [gold]Block[/gold] take [blue]20%[/blue] more damage.",
-"WOCKY-PAPER_FAWX.flavor": "A masterful recreation of a peculiar little creature.",
+	"WOCKY-PAPER_FAWX.title": "Paper Fawx",
+	"WOCKY-PAPER_FAWX.description": "Enemies with [gold]Block[/gold] take [blue]20%[/blue] more damage.",	
+	"WOCKY-PAPER_FAWX.flavor": "A masterful recreation of a peculiar little creature.",
 
-"WOCKY-SLIMY_WATCH.title": "Slimy Watch",
-"WOCKY-SLIMY_WATCH.description": "Upon pickup, add [blue]1[/blue] [gold]Time Warp[/gold] to your Deck.",
-"WOCKY-SLIMY_WATCH.flavor": "Tick Tok Tick… the watch itself seems to be out of patience.",
+	"WOCKY-SLIMY_WATCH.title": "Slimy Watch",
+	"WOCKY-SLIMY_WATCH.description": "Upon pickup, add [blue]1[/blue] [gold]Time Warp[/gold] to your [gold]Deck[/gold].",	
+	"WOCKY-SLIMY_WATCH.flavor": "Tick Tok Tick… the watch itself seems to be out of patience.",
 
-"WOCKY-GREEDY_SPIRIT.title": "Greedy Spirit",
-"WOCKY-GREEDY_SPIRIT.description": "Take ALL [blue]3[/blue] options from Wocky. When you open a card reward, automatically obtain a copy of all cards.",
-"WOCKY-GREEDY_SPIRIT.flavor": "Greed is good.",
+	"WOCKY-GREEDY_SPIRIT.title": "Greedy Spirit",
+	"WOCKY-GREEDY_SPIRIT.description": "Take ALL [blue]3[/blue] options from [purple]Wocky[/purple]. When you open a card reward, automatically obtain a copy of all cards.",	
+	"WOCKY-GREEDY_SPIRIT.flavor": "Greed is good.",
 
-"WOCKY-FAVORABLE_WINDS.title": "Favorable Winds",
-"WOCKY-FAVORABLE_WINDS.description": "Give your [blue]2[/blue] most recent relics to Wocky. Gain {energyPrefix:energyIcons(1)} at the start of each turn.",
-"WOCKY-FAVORABLE_WINDS.flavor": "You can feel the winds carrying you up The Spire.",
+	"WOCKY-FAVORABLE_WINDS.title": "Favorable Winds",
+	"WOCKY-FAVORABLE_WINDS.description": "Give your [blue]2[/blue] most recent [gold]Relics[/gold] to [purple]Wocky[/purple]. Gain {energyPrefix:energyIcons(1)} at the start of each turn.",	
+	"WOCKY-FAVORABLE_WINDS.flavor": "You can feel the winds carrying you up The Spire.",
 
-"WOCKY-TURNIP.title": "Turnip",
-"WOCKY-TURNIP.description": "You can no longer become [gold]Frail[/gold].",
-"WOCKY-TURNIP.flavor": "A potent tool in many tonics.",
+	"WOCKY-TURNIP.title": "Turnip",
+	"WOCKY-TURNIP.description": "You can no longer become [gold]Frail[/gold].",	
+	"WOCKY-TURNIP.flavor": "A potent tool in many tonics.",
 
-"WOCKY-GINGER.title": "Ginger",
-"WOCKY-GINGER.description": "You can no longer become [gold]Weakened[/gold].",
-"WOCKY-GINGER.flavor": "Best with Ginger."
+	"WOCKY-GINGER.title": "Ginger",
+	"WOCKY-GINGER.description": "You can no longer become [gold]Weakened[/gold].",	
+	"WOCKY-GINGER.flavor": "Best with Ginger."
 }

@@ -1,25 +1,3 @@
 {
-	"WOCKY-TURNIP.title": "Turnip",
-	"WOCKY-TURNIP.description": "[gold]Relic:[/gold] You can no longer become [gold]Frail[/gold].",
-	"WOCKY-TURNIP.smartDescription": "[gold]Relic:[/gold] You can no longer become [gold]Frail[/gold].",
-
-	"WOCKY-GINGER.title": "Ginger",
-	"WOCKY-GINGER.description": "[gold]Relic:[/gold] You can no longer become [gold]Weakened.[/gold]",
-	"WOCKY-GINGER.smartDescription": "[gold]Relic:[/gold] You can no longer become [gold]Weakened.[/gold]",
-
-	"WOCKY-STRAWBERRY.title": "Strawberry",
-	"WOCKY-STRAWBERRY.description": "[gold]Relic:[/gold] Upon pickup, raise your [gold]Max HP[gold] by [blue]7[/blue].",
-	"WOCKY-STRAWBERRY.smartDescription": "[gold]Relic:[/gold] Upon pickup, raise your [gold]Max HP[gold] by [blue]7[/blue].",
-
-	"WOCKY-PAPER_KRANE.title": "Paper Krane",
-	"WOCKY-PAPER_KRANE.description": "[gold]Relic:[/gold] You can no longer become [gold]Weakened.[/gold]",
-	"WOCKY-PAPER_KRANE.smartDescription": "[gold]Relic:[/gold] You can no longer become [gold]Weakened.[/gold]",
-
-	"WOCKY-PAPER_PHROG.title": "Paper Phrog",
-	"WOCKY-PAPER_PHROG.description": "[gold]Relic:[/gold] Enemies with [gold]Vulnerable[/gold] take [blue]75%[/blue] more damage rather than [blue]50%[/blue].",
-	"WOCKY-PAPER_PHROG.smartDescription": "[gold]Relic:[/gold] Enemies with [gold]Vulnerable[/gold] take [blue]75%[/blue] more damage rather than [blue]50%[/blue].",
-
-	"WOCKY-PAPER_FAWX.title": "Paper Fawx",
-	"WOCKY-PAPER_FAWX.description": "[gold]Relic:[/gold] Enemies with [gold]Block[/gold] take [blue]15%[/blue] more damage.",
-	"WOCKY-PAPER_FAWX.smartDescription": "[gold]Relic:[/gold] Enemies with [gold]Block[/gold] take [blue]15%[/blue] more damage."
+	
 }

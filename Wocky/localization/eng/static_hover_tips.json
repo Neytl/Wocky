@@ -1,3 +1,19 @@
 {
-  
+	"WOCKY-Turnip.title": "Turnip",
+	"WOCKY-Turnip.description": "[gold]Relic:[/gold] You can no longer become [gold]Frail[/gold].",
+
+	"WOCKY-Ginger.title": "Ginger",
+	"WOCKY-Ginger.description": "[gold]Relic:[/gold] You can no longer become [gold]Weakened.[/gold]",
+
+	"WOCKY-Strawberry.title": "Strawberry",
+	"WOCKY-Strawberry.description": "[gold]Relic:[/gold] Upon pickup, raise your [gold]Max HP[gold] by [blue]7[/blue].",
+
+	"WOCKY-PaperKrane.title": "Paper Krane",
+	"WOCKY-PaperKrane.description": "[gold]Relic:[/gold] Enemies with [gold]Weak[/gold] deal [blue]40%[/blue] less damage to you rather than [blue]25%[/blue].",
+
+	"WOCKY-PaperPhrog.title": "Paper Phrog",
+	"WOCKY-PaperPhrog.description": "[gold]Relic:[/gold] Enemies with [gold]Vulnerable[/gold] take [blue]75%[/blue] more damage rather than [blue]50%[/blue].",
+
+	"WOCKY-PaperFawx.title": "Paper Fawx",
+	"WOCKY-PaperFawx.description": "[gold]Relic:[/gold] Enemies with [gold]Block[/gold] take [blue]20%[/blue] more damage."
 }

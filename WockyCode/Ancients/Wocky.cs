@@ -29,16 +29,16 @@ public class Wocky : CustomAncientModel
     protected override OptionPools MakeOptionPools => new OptionPools(
         [
             // Finished
-            // AncientOption<HoardersRing>(),
-            // AncientOption<PaperDragun>(),
-            // AncientOption<ByrdFeed>(),
+            AncientOption<HoardersRing>(),
+            AncientOption<PaperDragun>(),
+            AncientOption<ByrdFeed>(),
             AncientOption<RustedHelm>(),
             AncientOption<ShinyRock>(),
             AncientOption<FavorableWinds>(),
-            // AncientOption<SlimyWatch>(),
-            // AncientOption<RuffledPlume>(),
-            // AncientOption<PilferedGoods>(),
-            // AncientOption<GreedySpirit>()
+            AncientOption<SlimyWatch>(),
+            AncientOption<RuffledPlume>(),
+            AncientOption<PilferedGoods>(),
+            AncientOption<GreedySpirit>()
         ]
     );
 
