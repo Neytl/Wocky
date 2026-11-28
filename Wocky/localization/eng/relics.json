@@ -47,9 +47,9 @@
 
 	"WOCKY-TURNIP.title": "Turnip",
 	"WOCKY-TURNIP.description": "You can no longer become [gold]Frail[/gold].",	
-	"WOCKY-TURNIP.flavor": "A potent tool in many tonics.",
+	"WOCKY-TURNIP.flavor": "Best with Ginger.",
 
 	"WOCKY-GINGER.title": "Ginger",
 	"WOCKY-GINGER.description": "You can no longer become [gold]Weakened[/gold].",	
-	"WOCKY-GINGER.flavor": "Best with Ginger."
+	"WOCKY-GINGER.flavor": "A potent tool in many tonics."
 }

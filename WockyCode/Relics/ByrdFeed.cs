@@ -14,14 +14,14 @@ public class ByrdFeed() : WockyRelic
 {
     protected override IEnumerable<IHoverTip> ExtraHoverTips => new[]
     {
-        WockyTips.RelicHoverTip<Ginger>(),
         WockyTips.RelicHoverTip<Turnip>(),
+        WockyTips.RelicHoverTip<Ginger>(),
         WockyTips.RelicHoverTip<Strawberry>()
     };
     public override async Task AfterObtained()
     {
-        _ = await RelicCmd.Obtain(ModelDb.GetById<RelicModel>(ModelDb.GetId<Ginger>()).ToMutable(), Owner);
         _ = await RelicCmd.Obtain(ModelDb.GetById<RelicModel>(ModelDb.GetId<Turnip>()).ToMutable(), Owner);
+        _ = await RelicCmd.Obtain(ModelDb.GetById<RelicModel>(ModelDb.GetId<Ginger>()).ToMutable(), Owner);
         _ = await RelicCmd.Obtain(ModelDb.GetById<RelicModel>(ModelDb.GetId<Strawberry>()).ToMutable(), Owner);
     }
     

@@ -23,8 +23,8 @@ public abstract class WockyRelic : CustomRelicModel
     protected override string PackedIconOutlinePath =>
         $"{this.GetType().Name}-O.png".RelicImagePath();
 
-    // protected override string BigIconPath => $"{this.GetType().Name}.png".BigRelicImagePath();
-    protected override string BigIconPath => PackedIconPath;
+    protected override string BigIconPath => $"{this.GetType().Name}.png".BigRelicImagePath();
+    // protected override string BigIconPath => PackedIconPath;
     
     public override RelicRarity Rarity =>
         RelicRarity.Ancient;

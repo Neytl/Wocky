@@ -11,29 +11,83 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8d44e643-6ea1-4a33-a84b-0243199fefe1" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Ginger.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Ginger.png.import" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/PaperFawx.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/PaperFawx.png.import" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/PaperKrane.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/PaperPhrog.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Strawberry.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Turnip.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Wocky/images/relics/icons/Turnip.png.import" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WockyCode/WockyTips.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/ByrdFeed-O.png-b49a365d6eae788981c012096514612b.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/ByrdFeed-O.png-b49a365d6eae788981c012096514612b.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/ByrdFeed-O.png-b49a365d6eae788981c012096514612b.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/ByrdFeed-O.png-b49a365d6eae788981c012096514612b.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/ByrdFeed.png-d188b63350dd7be309b5e0aff8dfe36e.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/ByrdFeed.png-d188b63350dd7be309b5e0aff8dfe36e.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/ByrdFeed.png-d188b63350dd7be309b5e0aff8dfe36e.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/ByrdFeed.png-d188b63350dd7be309b5e0aff8dfe36e.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/FavorableWinds-O.png-b9e3a114be00a6f28e9de07a085c8e2c.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/FavorableWinds-O.png-b9e3a114be00a6f28e9de07a085c8e2c.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/FavorableWinds-O.png-b9e3a114be00a6f28e9de07a085c8e2c.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/FavorableWinds-O.png-b9e3a114be00a6f28e9de07a085c8e2c.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/FavorableWinds.png-8f5255b33c1e58758797e12834d51701.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/FavorableWinds.png-8f5255b33c1e58758797e12834d51701.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/FavorableWinds.png-8f5255b33c1e58758797e12834d51701.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/FavorableWinds.png-8f5255b33c1e58758797e12834d51701.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/GreedySpirit-O.png-a9df0c799ff17906770e0b803919b512.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/GreedySpirit-O.png-a9df0c799ff17906770e0b803919b512.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/GreedySpirit-O.png-a9df0c799ff17906770e0b803919b512.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/GreedySpirit-O.png-a9df0c799ff17906770e0b803919b512.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/GreedySpirit.png-27127a5ca78ce6da6fcd039adf772a82.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/GreedySpirit.png-27127a5ca78ce6da6fcd039adf772a82.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/GreedySpirit.png-27127a5ca78ce6da6fcd039adf772a82.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/GreedySpirit.png-27127a5ca78ce6da6fcd039adf772a82.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/HoardersRing-O.png-85d929d47868bf7479db5128d1d3906f.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/HoardersRing-O.png-85d929d47868bf7479db5128d1d3906f.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/HoardersRing-O.png-85d929d47868bf7479db5128d1d3906f.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/HoardersRing-O.png-85d929d47868bf7479db5128d1d3906f.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/HoardersRing.png-ed10055ebacf819a0e3975afa2e17ee1.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/HoardersRing.png-ed10055ebacf819a0e3975afa2e17ee1.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/HoardersRing.png-ed10055ebacf819a0e3975afa2e17ee1.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/HoardersRing.png-ed10055ebacf819a0e3975afa2e17ee1.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/PaperDragun-O.png-e1b39128a3381c0158fdc911d58b4953.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/PaperDragun-O.png-e1b39128a3381c0158fdc911d58b4953.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/PaperDragun-O.png-e1b39128a3381c0158fdc911d58b4953.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/PaperDragun-O.png-e1b39128a3381c0158fdc911d58b4953.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/PaperDragun.png-3b8e287a3549b132e4e02f6455900745.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/PaperDragun.png-3b8e287a3549b132e4e02f6455900745.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/PaperDragun.png-3b8e287a3549b132e4e02f6455900745.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/PaperDragun.png-3b8e287a3549b132e4e02f6455900745.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/PaperFawx-O.png-b6bf8d54db5851d2b35d23bccc2af527.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/PaperFawx-O.png-b6bf8d54db5851d2b35d23bccc2af527.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/PaperFawx-O.png-b6bf8d54db5851d2b35d23bccc2af527.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/PaperFawx-O.png-b6bf8d54db5851d2b35d23bccc2af527.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/PaperFawx.png-fcc5ca610e2863bc2296554a9312bc6c.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/PaperFawx.png-fcc5ca610e2863bc2296554a9312bc6c.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/PaperFawx.png-fcc5ca610e2863bc2296554a9312bc6c.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/PaperFawx.png-fcc5ca610e2863bc2296554a9312bc6c.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/RuffledPlume-O.png-79b4ac12bcdb1bf3075c4748ab08532a.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/RuffledPlume-O.png-79b4ac12bcdb1bf3075c4748ab08532a.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/RuffledPlume-O.png-79b4ac12bcdb1bf3075c4748ab08532a.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/RuffledPlume-O.png-79b4ac12bcdb1bf3075c4748ab08532a.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/RuffledPlume.png-b2599ec8e04d34a1e12afa751bbc7029.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/RuffledPlume.png-b2599ec8e04d34a1e12afa751bbc7029.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/RuffledPlume.png-b2599ec8e04d34a1e12afa751bbc7029.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/RuffledPlume.png-b2599ec8e04d34a1e12afa751bbc7029.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/RustedHelm-O.png-5faeaf3f739196f445968c5b1bbbc55c.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/RustedHelm-O.png-5faeaf3f739196f445968c5b1bbbc55c.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/RustedHelm-O.png-5faeaf3f739196f445968c5b1bbbc55c.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/RustedHelm-O.png-5faeaf3f739196f445968c5b1bbbc55c.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/RustedHelm.png-859162817b814a0059aeb9aa45dcbc6a.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/RustedHelm.png-859162817b814a0059aeb9aa45dcbc6a.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/RustedHelm.png-859162817b814a0059aeb9aa45dcbc6a.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/RustedHelm.png-859162817b814a0059aeb9aa45dcbc6a.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/ShinyRock-O.png-7160563f3ecc40e57e631e87d16a28d2.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/ShinyRock-O.png-7160563f3ecc40e57e631e87d16a28d2.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/ShinyRock-O.png-7160563f3ecc40e57e631e87d16a28d2.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/ShinyRock-O.png-7160563f3ecc40e57e631e87d16a28d2.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/ShinyRock.png-55598870bcbeeb64f139a0a7d3ceba40.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/ShinyRock.png-55598870bcbeeb64f139a0a7d3ceba40.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/ShinyRock.png-55598870bcbeeb64f139a0a7d3ceba40.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/ShinyRock.png-55598870bcbeeb64f139a0a7d3ceba40.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/SlimyWatch-O.png-19f70fa89aa96dfdf2a19a9097c24db6.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/SlimyWatch-O.png-19f70fa89aa96dfdf2a19a9097c24db6.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/SlimyWatch-O.png-19f70fa89aa96dfdf2a19a9097c24db6.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/SlimyWatch-O.png-19f70fa89aa96dfdf2a19a9097c24db6.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/SlimyWatch.png-f559932347d57caef25eb0b0cdd5c9ae.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/SlimyWatch.png-f559932347d57caef25eb0b0cdd5c9ae.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/SlimyWatch.png-f559932347d57caef25eb0b0cdd5c9ae.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/SlimyWatch.png-f559932347d57caef25eb0b0cdd5c9ae.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/map_icon.png-64c4e5dd0e4fdb8729bdba184e649038.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/map_icon.png-64c4e5dd0e4fdb8729bdba184e649038.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/map_icon.png-64c4e5dd0e4fdb8729bdba184e649038.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/map_icon.png-64c4e5dd0e4fdb8729bdba184e649038.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/map_icon_outline.png-099b2f118020ed7784a98effafb29088.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/map_icon_outline.png-099b2f118020ed7784a98effafb29088.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/map_icon_outline.png-099b2f118020ed7784a98effafb29088.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/map_icon_outline.png-099b2f118020ed7784a98effafb29088.md5" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/small_icon_outline.png-d9373e848a84c82e145e7e295dcd2599.ctex" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/small_icon_outline.png-d9373e848a84c82e145e7e295dcd2599.ctex" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.godot/imported/small_icon_outline.png-d9373e848a84c82e145e7e295dcd2599.md5" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/imported/small_icon_outline.png-d9373e848a84c82e145e7e295dcd2599.md5" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.godot/uid_cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/uid_cache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Wocky/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky.sln.DotSettings.user" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/powers.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/ancients/map_icon.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/ancients/map_icon.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/ancients/map_icon_outline.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/ancients/map_icon_outline.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/ancients/small_icon_outline.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/ancients/small_icon_outline.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/ByrdFeed-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/ByrdFeed-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/ByrdFeed.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/ByrdFeed.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/FavorableWinds-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/FavorableWinds-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/FavorableWinds.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/FavorableWinds.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/GreedySpirit-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/GreedySpirit-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/GreedySpirit.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/GreedySpirit.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/HoardersRing-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/HoardersRing-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/HoardersRing.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/HoardersRing.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/PaperDragun-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/PaperDragun-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/PaperDragun.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/PaperDragun.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/PaperFawx-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/PaperFawx-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/PaperFawx.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/PaperFawx.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/RuffledPlume-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/RuffledPlume-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/RuffledPlume.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/RuffledPlume.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/RustedHelm-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/RustedHelm-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/RustedHelm.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/RustedHelm.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/ShinyRock-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/ShinyRock-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/ShinyRock.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/ShinyRock.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/SlimyWatch-O.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/SlimyWatch-O.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Wocky/images/relics/SlimyWatch.png" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/images/relics/SlimyWatch.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/relics.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Wocky/localization/eng/static_hover_tips.json" beforeDir="false" afterPath="$PROJECT_DIR$/Wocky/localization/eng/static_hover_tips.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Ancients/Wocky.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/WockyCode/Relics/ByrdFeed.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/ByrdFeed.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/PaperDragun.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/PaperDragun.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/RuffledPlume.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/RuffledPlume.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/RustedHelm.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/RustedHelm.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/ShinyRock.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/PaperFawx.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/PaperFawx.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/WockyCode/Relics/WockyRelic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/WockyCode/Relics/WockyRelic.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,6 +110,7 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5ea39e07070b4c4ea0a44ba0e29ff9a5a34600/d5/f666d4e1/PenNib.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/750a787146734ce3aaba7b365f9eac71db28/a3/a13c7e5c/List`1.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/1e/e1f4656e/Nunchaku.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/97f10687c3064798ab758b9f23f34dfb8ee400/20/15ccc570/BrightestFlame.cs" root0="SKIP_HIGHLIGHTING" />
@@ -194,6 +249,14 @@
     "Publish to folder.Publish Wocky to folder (28).executor": "Run",
     "Publish to folder.Publish Wocky to folder (29).executor": "Run",
     "Publish to folder.Publish Wocky to folder (3).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (30).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (31).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (32).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (33).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (34).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (35).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (36).executor": "Run",
+    "Publish to folder.Publish Wocky to folder (37).executor": "Run",
     "Publish to folder.Publish Wocky to folder (4).executor": "Run",
     "Publish to folder.Publish Wocky to folder (5).executor": "Run",
     "Publish to folder.Publish Wocky to folder (6).executor": "Run",
@@ -393,6 +456,70 @@
       </riderPublish>
       <method v="2" />
     </configuration>
+    <configuration name="Publish Wocky to folder (30)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (31)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (32)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (33)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (34)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (35)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (36)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
+    <configuration name="Publish Wocky to folder (37)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
     <configuration name="Publish Wocky to folder (3)" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-6646368459314016508" uuid_low="-5670341007700244043">
         <runtimes>
@@ -466,7 +593,7 @@
       <method v="2" />
     </configuration>
     <configuration name="Editor" type="RunExe" factoryName=".NET Executable">
-      <option name="EXE_PATH" value="$PROJECT_DIR$/../../../../megadot/MegaDot_v4.5.1-stable_mono_win64.exe" />
+      <option name="EXE_PATH" value="C:\megadot\MegaDot_v4.5.1-stable_mono_win64.exe" />
       <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot; --editor" />
       <option name="WORKING_DIRECTORY" value="C:\Users\nrr00\RiderProjects\Wocky" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -482,7 +609,7 @@
       </method>
     </configuration>
     <configuration name="Player" type="RunExe" factoryName=".NET Executable">
-      <option name="EXE_PATH" value="$PROJECT_DIR$/../../../../megadot/MegaDot_v4.5.1-stable_mono_win64.exe" />
+      <option name="EXE_PATH" value="C:\megadot\MegaDot_v4.5.1-stable_mono_win64.exe" />
       <option name="PROGRAM_PARAMETERS" value="--path &quot;./&quot;" />
       <option name="WORKING_DIRECTORY" value="C:\Users\nrr00\RiderProjects\Wocky" />
       <option name="PASS_PARENT_ENVS" value="1" />
@@ -513,6 +640,17 @@
   </component>
   <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="Initial Commit" />
@@ -525,7 +663,8 @@
     <MESSAGE value="Nerf ShinyRock" />
     <MESSAGE value="Balance changes." />
     <MESSAGE value="ShinyRock fixes" />
-    <option name="LAST_COMMIT_MESSAGE" value="ShinyRock fixes" />
+    <MESSAGE value="Add hover tips" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add hover tips" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
